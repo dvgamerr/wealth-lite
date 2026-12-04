@@ -12,9 +12,9 @@
     "*": "prettier --check . --write"
   },
   "dependencies": {
-    "@astrojs/svelte": "^9.0.1",
+    "@astrojs/svelte": "^9.1.6",
     "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.2.3",
+    "astro": "^7.4.14",
     "numeral": "^2.0.6",
     "svelte": "^5.56.9",
     "tailwindcss": "^4.3.3"
